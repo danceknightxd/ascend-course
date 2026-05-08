@@ -1,0 +1,46 @@
+
+# HOW TO HOST YOUR ASCEND COURSE — STEP BY STEP
+# ================================================
+# The problem: Blogger strips all <style> and <script> tags from page content.
+# The solution: Host the course file on GitHub Pages (free) and embed it via iframe.
+
+STEP 1 — CREATE A GITHUB ACCOUNT (if you don't have one)
+  → Go to https://github.com and sign up free
+
+STEP 2 — CREATE A NEW REPOSITORY
+  → Click the + button → New repository
+  → Name it: ascend-course (or anything you like)
+  → Set it to PUBLIC
+  → Tick "Add a README file"
+  → Click "Create repository"
+
+STEP 3 — UPLOAD YOUR COURSE FILE
+  → In your new repository, click "Add file" → "Upload files"
+  → Upload the file: self-development-course.html
+  → IMPORTANT: rename it to index.html before uploading
+    (or rename after upload by clicking the file → Edit → change filename)
+  → Commit the file
+
+STEP 4 — ENABLE GITHUB PAGES
+  → In your repository, go to Settings → Pages (left sidebar)
+  → Under "Source" select "Deploy from a branch"
+  → Branch: main, Folder: / (root)
+  → Click Save
+  → Wait 2-3 minutes
+  → Your URL will be: https://YOUR-USERNAME.github.io/ascend-course/
+
+STEP 5 — UPDATE THE BLOGGER EMBED FILE
+  → Open blogger-embed-code.html
+  → Replace REPLACE_WITH_YOUR_GITHUB_PAGES_URL with your actual URL
+  → Example: https://neallloyd.github.io/ascend-course/
+
+STEP 6 — PASTE INTO BLOGGER
+  → Go to your Blogger page editor
+  → Switch to HTML view (not Compose view)
+  → DELETE everything in the editor
+  → Paste the entire contents of blogger-embed-code.html
+  → Save and publish
+
+STEP 7 — DONE ✓
+  → Your course will load full-screen inside your Blogger page
+  → All styling, JavaScript, videos, and interactivity will work perfectly
